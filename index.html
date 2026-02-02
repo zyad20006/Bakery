@@ -5,8 +5,9 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="css/all.min.css" />
     <link rel="stylesheet" href="css/bootstrap.min.css" />
-    <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/bootstrap.min.css.map" />
+    <link rel="stylesheet" href="css/style.css" />
+
     <title>Document</title>
   </head>
   <body>
@@ -31,23 +32,23 @@
             id="navbarNav"
           >
             <ul class="navbar-nav gap-3 w-75 d-flex justify-content-around">
-              <li class="nav-item text-primary">
-                <a class="nav-link active text-white" href="#"> Home</a>
+              <li class="nav-item">
+                <a class="nav-link active text-white sc" href="#"> Home</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link text-white" href="#About">About</a>
+                <a class="nav-link text-white sc" href="#About">About</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link text-white" href="#Office">Our Office</a>
+                <a class="nav-link text-white sc" href="#Office">Our Office</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link text-white" href="#">Gallery</a>
+                <a class="nav-link text-white sc" href="#">Gallery</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link text-white" href="#">Blog</a>
+                <a class="nav-link text-white sc" href="#">Blog</a>
               </li>
               <li class="nav-item">
-                <a class="nav-link text-white" href="#">Contact</a>
+                <a class="nav-link text-white sc" href="#">Contact</a>
               </li>
             </ul>
           </div>
@@ -57,7 +58,8 @@
         class="d-flex align-items-center justify-content-center"
         style="
           background-image: url(images/hero-background.jpg);
-          background-size: 100% 100%;
+
+          background-size: cover;
           height: 100vh;
         "
       >
@@ -73,12 +75,12 @@
         </div>
       </div>
     </header>
-    <section id="About">
-      <div class="container p-3 d-flex">
-        <div class="w-50">
+    <section id="About" class="p-5">
+      <div class="container p-3 d-flex v-m">
+        <div class="v-m-img">
           <img src="images/who-we-are.jpg" alt="" class="w-100" />
         </div>
-        <div class="ms-5">
+        <div class="ms-5 mt-5">
           <h-info>
             <h3>Who we are?</h3>
             <p>
@@ -129,10 +131,10 @@
     </section>
     <section
       id="Office"
-      class="p-4"
+      class="p-5"
       style="background-color: rgb(243, 246, 248)"
     >
-      <div class="container p-3 d-flex justify-content-between">
+      <div class="container p-4 d-flex justify-content-between v-m">
         <div class="w-75 text-start">
           <h3>Our Location</h3>
           <p>
@@ -143,7 +145,7 @@
           </p>
           <p>WE are so happy with the.everyday our lives better</p>
         </div>
-        <div class="w-50">
+        <div class="">
           <img src="images/our-loaction.jpg" alt="" class="w-75" />
         </div>
       </div>
@@ -251,51 +253,95 @@
       </div>
     </section>
     <section class="bg-black .bg-gradient text-white">
-      <div class="container d-flex p-5">
-        <info class="w-25">
+      <div class="container p-5 v-m-h-info">
+        <info class="v-m-info">
           <h4>About us</h4>
-          <p>I am text block . click edit button to change this text. Lorem ipsum dolor sit amet consectetur adipisicing elit. Rem nisi, adipisci amet ipsam maiores asperiores.</p>
-        <p>we are the champions ! we are are most amazing thems of all times </p>
+          <p>
+            I am text block . click edit button to change this text. Lorem ipsum
+            dolor sit amet consectetur adipisicing elit. Rem nisi, adipisci amet
+            ipsam maiores asperiores.
+          </p>
+          <p>
+            we are the champions ! we are are most amazing thems of all times
+          </p>
         </info>
-        <info class="w-25 ms-4">
-          <h4>Why  we are special? </h4>
-        <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> Our magical rescipe.</p>
-        <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> We care about enviroment.</p>
-        <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> We are trusted by hundreds of clientd</p>
-        <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> social media love us</p>
-        <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> this is this list is super easy to create</p>
+        <info class="v-m-info">
+          <h4>Why we are special?</h4>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> Our magical rescipe.
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> We care about enviroment.
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> We are trusted by
+            hundreds of clientd
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> social media love us
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> this is this list is
+            super easy to create
+          </p>
         </info>
-        <info class="w-25 ms-4">
-          <h4>Opening Hours </h4>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> Monday 10AM-9PM</p>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> Tuesday 10AM-9PM</p>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> Wenesday 10AM-9PM</p>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> Thursday 10AM-10PM</p>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> Friday 10AM-10PM</p>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span> Weekends  10AM-11PM</p>
+        <info class="v-m-info">
+          <h4>Opening Hours</h4>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> Monday 10AM-9PM
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> Tuesday 10AM-9PM
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> Wenesday 10AM-9PM
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> Thursday 10AM-10PM
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> Friday 10AM-10PM
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span> Weekends 10AM-11PM
+          </p>
         </info>
-        <info class="w-25 ms-4">
-          <h4>Opening Hours </h4>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span><i class="fa-solid fa-location-dot"></i> road 173-38B,SillicTown 7845MD,great country</p>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span><i class="fa-solid fa-phone"></i>01022733779</p>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span><i class="fa-solid fa-envelope"></i>mjzyad2006@gmail.com</p>
-      <p style="border-bottom: 1px rgb(255, 255, 255) solid;"><span style="font-weight: bolder; ">></span><i class="fa-regular fa-earth-europe"></i>https://www.ELZOZ.com</p>
-     </info>
+        <info class="v-m-info">
+          <h4>Opening Hours</h4>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span
+            ><i class="fa-solid fa-location-dot"></i> road 173-38B,SillicTown
+            7845MD,great country
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span
+            ><i class="fa-solid fa-phone"></i>01022733779
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span
+            ><i class="fa-solid fa-envelope"></i>mjzyad2006@gmail.com
+          </p>
+          <p style="border-bottom: 1px rgb(255, 255, 255) solid">
+            <span style="font-weight: bolder">></span
+            ><i class="fa-regular fa-earth-europe"></i>https://www.ELZOZ.com
+          </p>
+        </info>
       </div>
     </section>
     <footer class="bg-body-secondary">
-      <div class="container text-center ">
-        <img src="images/logo01.png" alt="">
+      <div class="container text-center">
+        <img src="images/logo01.png" alt="" class="w-25" />
         <p>Copyright 2017.ALL rights resend.</p>
-        <div >
-          <i class="fa-brands fa-facebook"></i>
-          <i class="fa-brands fa-google-plus"></i>
-          <i class="fa-brands fa-linkedin"></i>
-          <i class="fa-brands fa-twitter"></i>
+        <div>
+          <i class="fa-brands fa-facebook fs-2"></i>
+          <i class="fa-brands fa-google-plus fs-2"></i>
+          <i class="fa-brands fa-linkedin fs-2"></i>
+          <i class="fa-brands fa-twitter fs-2"></i>
         </div>
       </div>
     </footer>
     <script src="js/all.min.js"></script>
     <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/main.js"></script>
   </body>
 </html>

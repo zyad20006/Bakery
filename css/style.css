@@ -1,0 +1,36 @@
+@media  screen and (max-width:1024px) {
+   
+        .v-m{
+display: flex;
+flex-direction: column;
+align-items: center;
+
+        }
+        .v-m img{
+
+            width: 300px;
+            height: 300px;
+}
+.v-m-h-info {
+    display: grid;
+    grid-template-columns: repeat(1, 1fr);
+    gap: 20px;
+}
+
+.v-m-info {
+    padding: 15px;
+}
+
+}
+@media  screen and (min-width:1024px){
+    .v-m-h-info {
+    
+display: flex;
+}
+.v-m-info{
+    width: 25%;
+    margin-left: 1rem;
+    padding: 1rem;
+}
+
+}
