@@ -2,15 +2,21 @@
     width: 100%;
 
 }
+.v-m-obj{
+    width: 25%;
+}
 
 
 @media  screen and (max-width:1024px) {
+   
    
         .v-m{
 display: flex;
 flex-direction: column;
 align-items: center;
 justify-content: center;
+
+
 
         }
         .v-m img{
@@ -32,6 +38,10 @@ justify-content: center;
     height: 200px;
     margin-top: 1rem;
     padding: 1rem;
+}
+.v-m-obj{
+    height: 20;
+    width: 60%;
 }
 
 }
